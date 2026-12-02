@@ -77,6 +77,7 @@ Sources watched:
 
 Entries:
 
+- 2026-11-30: AMLA submits final draft implementing technical standards for a common EU format for suspicion reports and transaction records to the European Commission - a data-schema reference for suspicious-activity reporting pipelines; the Commission has yet to adopt it, and the stated application dates are 10 July 2031 for transaction records and 10 July 2032 for suspicion reports. https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en
 - 2026-11-23: OFAC sanctions over two dozen Iranian exchange houses, front companies and key personnel under Operation Economic Outcast - the release maps the rahbar-company structure and Dubai/Hong Kong front-company layering behind Iran's shadow banking, a concrete network typology to pair with the Oct 1 FinCEN A7 alert. https://home.treasury.gov/news/press-releases/sb0699/
 
 - 2026-11-23: FinCEN Financial Trend Analysis identifies approximately $14.7 billion in U.S. financial activity (January 2025 - August 2026) potentially linked to Iranian shadow banking, derived from SAR filings - SAR-derived scale and typology data to pair with the same day's OFAC designations and the Oct 1 A7 alert. https://www.fincen.gov/news/news-releases/treasury-identifies-nearly-15-billion-potential-iranian-shadow-banking
