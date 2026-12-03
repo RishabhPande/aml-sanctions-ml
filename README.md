@@ -77,6 +77,7 @@ Sources watched:
 
 Entries:
 
+- 2026-12-02: AMLA publishes two sets of guidelines, one on business-wide money laundering and terrorist financing risk assessment and one on ongoing monitoring of business relationships - the monitoring guidelines are the reference text for transaction-monitoring design in the EU; both apply from 1 January 2028 and will replace the matching EBA guidelines, and this is a regulator publication, not compliance advice. https://www.amla.europa.eu/press-release-amla-publishes-guidelines-assessing-and-monitoring-money-laundering-risks_en
 - 2026-11-30: AMLA submits final draft implementing technical standards for a common EU format for suspicion reports and transaction records to the European Commission - a data-schema reference for suspicious-activity reporting pipelines; the Commission has yet to adopt it, and the stated application dates are 10 July 2031 for transaction records and 10 July 2032 for suspicion reports. https://www.amla.europa.eu/press-release-amla-finalises-standards-common-eu-format-reporting-suspicions_en
 - 2026-11-23: OFAC sanctions over two dozen Iranian exchange houses, front companies and key personnel under Operation Economic Outcast - the release maps the rahbar-company structure and Dubai/Hong Kong front-company layering behind Iran's shadow banking, a concrete network typology to pair with the Oct 1 FinCEN A7 alert. https://home.treasury.gov/news/press-releases/sb0699/
 
